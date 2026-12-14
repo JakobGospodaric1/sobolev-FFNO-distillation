@@ -1,0 +1,26 @@
+{
+  "conv_config": {
+    "linear_out": true,
+    "share_weight": true,
+    "avg_outs": true,
+    "next_input": "add",
+    "share_fork": false,
+    "factor": 4,
+    "norm_locs": [],
+    "group_width": 16,
+    "ff_weight_norm": true,
+    "n_ff_layers": 2,
+    "gain": 0.1,
+    "layer_norm": false,
+    "use_fork": false,
+    "mode": "full",
+    "dropout": 0.0,
+    "in_dropout": 0.0,
+    "input_dim": 3,
+    "modes": 16,
+    "n_layers": 24,
+    "width": 64
+  },
+  "normalizer_size": 3,
+  "checkpoint_name": "epoch=100-step=100999-valid_loss=0.02243.ckpt"
+}
